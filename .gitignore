@@ -1,0 +1,11 @@
+/bochs.log
+*.exe
+*.o
+*.out
+*.img
+bin/
+obj/
+build/
+Debug/
+Release/
+.vscode/
